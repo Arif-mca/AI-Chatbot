@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening"],
+      "responses": ["Hello! How can I assist you today?", "Hi there! What can I do for you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye"],
+      "responses": ["Goodbye! Have a great day!", "See you later!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That’s helpful"],
+      "responses": ["You're welcome!", "Glad I could help!"]
+    },
+    {
+      "tag": "about",
+      "patterns": ["Who are you?", "What can you do?", "Tell me about yourself"],
+      "responses": ["I'm an AI chatbot built using Python and NLP to assist users in answering queries."]
+    }
+  ]
+}
